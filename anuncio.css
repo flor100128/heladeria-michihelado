@@ -1,0 +1,25 @@
+
+dialog{position: relative;}
+.modal::backdrop{background: rgba(236, 150, 22, 0.349);}
+.modal{border: none; border-radius: 10px; padding: 20px; box-shadow: 0 0 10px rgba(0,0,0,0.5); width: 300px; ;text-align: center; font-family: Arial, sans-serif;position: relative;background-color: rgb(247, 209, 128); font-weight: bold; font-size: 16px;box-shadow: 10px 10px 5px rgba(165, 70, 7, 0.63); color: rgb(196, 113, 4); justify-content: center;align-items: center; margin:auto; margin-top: 40%;
+}
+.imgAnuncio{width: 250px; height: auto; border-radius: 10px; margin-top: 10px;animation: girar 1s infinite linear;}
+        @keyframes girar{
+            0%{transform: translate(0,-20px);}
+            5%{transform: translate(0,-19px);}
+            10%{transform: translate(0,-16px);}
+            25%{transition: traslate(0,-10px);}
+            50%{transform: translate(0,10px);}
+            75%{transform: translate(0,-10px);}
+            90%{transform: translate(0,-16px);}
+            95%{transform: translate(0,-19px);}
+            100%{transform: translate(0,-20px);}
+
+        }
+.imgAnuncio:hover{animation-duration: 0s; cursor: pointer;}
+#BotonAbrir{border-radius: 15px; font-size: 16px; padding: 20px; background-color: rgba(52, 219, 248, 0.555); border: none; transition: all 0.2s; justify-content: center;align-items: center; display: block; margin: 20px auto; color: rgb(0, 0, 0); font-weight: bold; font-family: Arial, Helvetica, sans-serif;}
+#BotonAbrir:hover{background-color: rgb(23, 239, 247); cursor: pointer; color: white;}
+#BotonCerrar{border-radius: 5px;border: none; color: rgb(231, 112, 32); padding: 10px;transition: all 0.3s;}
+#BotonCerrar:hover{background-color: rgb(247, 90, 90); border-radius: 12px; color: white;}
+#Aceptar{border-radius: 5px;border: none; color: rgb(231, 112, 32); padding: 10px;transition: all 0.3s; margin-left: 30px;}
+#Aceptar:hover{background-color: rgb(169, 241, 102); border-radius: 12px; color: white;}
